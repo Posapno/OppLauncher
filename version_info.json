@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "version": "1.0.0",
+  "published_at": "2026-12-21T17:52:17+00:00",
+  "files": [
+    {
+      "path": "game_files/__init__.py",
+      "sha256": "a95bd5ad3f11534ff9c94f79a25ab7b6d1b7ea984b6980bb6c3fafb4164a0ba9",
+      "size": 77
+    },
+    {
+      "path": "game_files/assets/album_cover.jpg",
+      "sha256": "bd4612f4cfe259a552941e9db8e1eb264b9acb5e56f51cc453d2efebb7a4fd0d",
+      "size": 97794
+    },
+    {
+      "path": "game_files/beatmap_generator.py",
+      "sha256": "4a764f507dd531679066b9dd51dbed01d5cdbbb3c1c8e026fd7dea3f1fba679e",
+      "size": 20201
+    },
+    {
+      "path": "game_files/config.py",
+      "sha256": "65df7d50065b9007491f7bd494eda32754b0beb234cbebaa02751be8061af207",
+      "size": 878
+    },
+    {
+      "path": "game_files/game.py",
+      "sha256": "d0c750bb6b001990bbc094ecb7ff104d02c5d449203c998d9f513943150b67f3",
+      "size": 12254
+    },
+    {
+      "path": "game_files/main.py",
+      "sha256": "0ba5ffd5fc69f38ddbef898caa95928a189eace6b0fa81a6d3156f5a2231af00",
+      "size": 18161
+    },
+    {
+      "path": "game_files/tracks/menu super cool music (1).mp3",
+      "sha256": "015e8ccd183677f9b50457bc4628663ae5fd56aa761786f9134ac761ed1b7d42",
+      "size": 10340309
+    }
+  ],
+  "news": [
+    {
+      "version": "1.0.0",
+      "title": "Initial public release",
+      "notes": "First public release of the rhythm game, including its game code, artwork, and soundtrack.",
+      "published_at": "2026-12-21T17:52:17+00:00"
+    }
+  ]
+}
